@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0F2942"/>
+  <g stroke="#1E4973" stroke-width="10" opacity="0.5">
+    <line x1="64" y1="128" x2="448" y2="128"/>
+    <line x1="64" y1="256" x2="448" y2="256"/>
+    <line x1="64" y1="384" x2="448" y2="384"/>
+    <line x1="128" y1="64" x2="128" y2="448"/>
+    <line x1="256" y1="64" x2="256" y2="448"/>
+    <line x1="384" y1="64" x2="384" y2="448"/>
+  </g>
+  <!-- Royal Tarpaulin Crown -->
+  <path d="M116 324 L144 176 L216 238 L256 144 L296 238 L368 176 L396 324 Z" fill="#E0A535"/>
+  <rect x="116" y="340" width="280" height="34" rx="10" fill="#FFFFFF"/>
+  <!-- Corner grommets / eyelets -->
+  <circle cx="88" cy="88" r="14" fill="none" stroke="#E0A535" stroke-width="8"/>
+  <circle cx="424" cy="88" r="14" fill="none" stroke="#E0A535" stroke-width="8"/>
+  <circle cx="88" cy="424" r="14" fill="none" stroke="#E0A535" stroke-width="8"/>
+  <circle cx="424" cy="424" r="14" fill="none" stroke="#E0A535" stroke-width="8"/>
+</svg>

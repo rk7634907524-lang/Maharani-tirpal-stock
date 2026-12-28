@@ -1,0 +1,6 @@
+{
+  "name": "MAHARANI TIRPAL",
+  "description": "Complete bilingual (Hindi & English) mobile business management app for Maharani Tirpal — track tarpaulin stock, purchases, sales billing, Cash/UPI/Credit payments, expenses, customer udhaar, profit & loss, reports, and backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
